@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Agency</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="p-10">
+    <!-- Navigation -->
+     <nav>
+        <ul class="flex mt-6 p-10">
+            <li> 
+                <a href="" class="ml[5rem] pb-2 text-[#1BC8DC] border-b-2 border-[#1BC8D3]">Home</a>
+               </li>  
+            <li> 
+                <a href="" class="ml-10 hover:pb-2 hover:text-[#1BC8D3] hover:border-b-2 hover:border-[#1BC8D3]">Skills</a>
+               </li>
+            <li> 
+                <a href="" class="ml-10 hover:pb-2 hover:text-[#1BC8D3] hover:border-b-2 hover:border-[#1BC8D3]">Services</a>
+               </li>
+            <li> 
+                <a href="" class="ml-10 hover:pb-2 hover:text-[#1BC8D3] hover:border-b-2 hover:border-[#1BC8D3]">Work</a>
+               </li>
+        </ul> 
+     </nav>
+
+     <!-- header -->
+      <header class="hero flex lg:flex-row md:flex-col sm:flex-col justify-between items-center mt-28">
+        <div>
+            <img src="data:image/jpeg;base64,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" class="w-[600px] h-[600px]">
+        </div>
+
+        <div class="mr-10 ml-10 md:mt-0 sm:mt-[6rem]">
+            <h1 class="text-5xl font-bold mb-10">Web <span class="text-[#1BC8D3]">Agency</span></h1>
+        <p class="w-96 mb-10">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Architecto laudantium culpa eum corporis. Labore magni esse distinctio quasi! Veritatis impedit quo et quae at dolorum architecto necessitatibus nemo officiis vitae!</p>
+        <div class="btns-container">
+            <button class="bg-[#1BC8D3] text-white px-8 py-2 mr-s mb-5">Services</button>
+            <button class="border-b-2 border-black font-bold p-2 ml-6 mb-5">Learn More</button>
+        </div>     
+
+        <div class="flex justify-around md:flex-row sm:flex-col">
+            <div class="flex flex-col justify-center items-center p-2 mr-5 mt-5 bg-[#1BC8D3]">
+                <h1 class="mt-5"><span class="font-bold">5 Star </span>Experience</h1>
+            <p class="text-center w-60 p-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia eius iusto est vel quia explicabo velit aut maxime aliquam, veritatis dolorem minima totam sed possimus ratione molestiae aliquid dolor rem?</p>
+            </div>
+
+            <div class="flex flex-col justify center items-center p-2 mr-5 mt-5 bg-[#1BC8D3] bg-opacity-20">
+                <h1 class="mt-5"> Make <span class="font-bold"> Your </span>Offer</h1>
+
+                <p class="text-center w-60 p-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae quidem, vitae recusandae reiciendis fuga officiis ipsum asperiores! Earum facere obcaecati ullam unde quos, explicabo aliquid, eum sed aut optio quasi?</p>
+            </div>
+        </div>
+    </div>
+      </header>
+      
+      <section class="mt-[10rem] ml-[5rem] flex justify-between items-center md:flex-row sm:flex-col md:text-left sm:text-center">
+        <div><h1 class="text-5xl font-bold mb-10">OUR <br><span class="text-[#1BC8D3]">Skills</span></h1>
+        <p class="w-96 mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam saepe corporis incidunt porro vel at? Facilis sed, assumenda deserunt quis dolores, cupiditate nisi vel vitae similique animi qui magnam reiciendis!</p>
+    
+        <button class="bg-[#1BC8D3] text-white py-2 px-10 mr-5 mb-5">Services</button>
+    </div>
+
+    <div class="image"><img src="https://trainingindustry.com/content/uploads/2020/01/Top-Technical-Skills-of-2020-2.4.20.jpg" class="w-[1000px] h-[500px]"></div>
+      </section>
+
+      <section class="mt-40">
+         <h1 class="ml-10 mb-10 text-4xl font-bold">Services</h1>
+         <div class="md:h-[60rem] sm:h-auto md:w-60 sm:w-auto items-center bg-[#292A2B] flex md:flex-nowrap sm:flex-wrap">
+            <!-- One -->
+             <div class="one">
+                <div class="relative w-[300px] ml-10 mb-10 bg-[#1BC8D3] left-20 top-10 p-10">
+                    <h1 class="font-bold mb-5">Web <br> Development</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus nesciunt perspiciatis voluptates recusandae non officia, quaerat quasi tempora deleniti eum optio doloremque dicta quam dolorem consequatur ipsa nulla labore molestiae.</p>
+                </div>
+                <div class="relative w-[300px] ml-10 mb-10 bg-[#1BC8D3] left-20 top-10 p-10">
+                    <h1 class="font-bold mb-5">Web <br> Design</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus nesciunt perspiciatis voluptates recusandae non officia, quaerat quasi tempora deleniti eum optio doloremque dicta quam dolorem consequatur ipsa nulla labore molestiae.</p>
+                </div>
+             </div>
+
+             <!-- Two -->
+               <div class="Two">
+                <div class="relative w-[300px] ml-10 mb-10 bg-[#292A2B] text-white left-20 top-10 p-10">
+                    <h1 class="font-bold mb-5">Analytic</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus nesciunt perspiciatis voluptates recusandae non officia, quaerat quasi tempora deleniti eum optio doloremque dicta quam dolorem consequatur ipsa nulla labore molestiae.</p>
+                </div>
+                <div class="relative w-[300px] ml-10 mb-10 bg-[#292A2B] text-white left-20 top-10 p-10">
+                    <h1 class="font-bold mb-5">Seo <br>& Smm</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus nesciunt perspiciatis voluptates recusandae non officia, quaerat quasi tempora deleniti eum optio doloremque dicta quam dolorem consequatur ipsa nulla labore molestiae.</p>
+                </div>
+             </div>
+
+         </div>
+        </section>
+
+        <section class="mt-32">
+            <h1 class="text-right mr-20 text-5xl font-bold mb-5">Recent Projects</h1>
+        
+            <div class="m-10 flex justify-around items-center flex-wrap mx-auto">
+               <div class="w-64 m-10">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTofHRKck7wKi28hhGCZDaTuOBGUiJ-veXn3g&s" class="w-100">
+                    <div class="bg-blue-400 p-2 text-white">Web Design</div>
+                </div>
+                <div class="w-64 m-10">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTofHRKck7wKi28hhGCZDaTuOBGUiJ-veXn3g&s" class="w-100">
+                    <div class="bg-blue-400 p-2 text-white">Web Design</div>
+                </div>
+                <div class="w-64 m-10">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTofHRKck7wKi28hhGCZDaTuOBGUiJ-veXn3g&s" class="w-100">
+                    <div class="bg-blue-400 p-2 text-white">Web Design</div>
+                </div>
+                <div class="w-64 m-10">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTofHRKck7wKi28hhGCZDaTuOBGUiJ-veXn3g&s" class="w-100">
+                    <div class="bg-blue-400 p-2 text-white">Web Design</div>
+                </div>
+               <div class="w-64 m-10">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTofHRKck7wKi28hhGCZDaTuOBGUiJ-veXn3g&s" class="w-100">
+                    <div class="bg-blue-400 p-2 text-white">Web Design</div>
+                </div>
+                <div class="w-64 m-10">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTofHRKck7wKi28hhGCZDaTuOBGUiJ-veXn3g&s" class="w-100">
+                    <div class="bg-blue-400 p-2 text-white">Web Design</div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-[#292A2B] py-10">
+            <div class="flex justify-around items-center flex-wrap">
+                <div class="card">
+                    <h1 class="font-bold mb-5 text-white">SITE MENU</h1>
+                    <p class="text-white">About Us</p>
+                    <p class="text-white">Photography</p>
+                    <p class="text-white">Lens Index</p>
+                </div>
+                <div class="card">
+                    <h1 class="font-bold mb-5 text-white">REVIEW</h1>
+                    <p class="text-white">Reviews</p>
+                    <p class="text-white">Camera Reviews</p>
+                    <p class="text-white">Lens Review</p>
+                    <p class="text-white">Other Gear Reviews</p>
+                </div>
+                <div class="card">
+                    <h1 class="font-bold mb-5 text-white">MORE</h1>
+                    <p class="text-white">Contact Us</p>
+                    <p class="text-white">Subscribe</p>
+                    <p class="text-white">Workshops</p>
+                    <p class="text-white">Support Us</p>
+                </div>
+            </div>
+        </footer>
+</body>
+</html>
